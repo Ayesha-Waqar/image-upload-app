@@ -1,0 +1,5 @@
+# Node modules (frontend & backend)
+node_modules/
+
+# Environment variables
+.env
